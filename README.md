@@ -1,4 +1,6 @@
 # Gestor de Incidencias
+**Nombre:** Leany Lizeth Hernández Martínez – 123630142
+**Clase:** Programación para Dispositivos Móviles I – UCENM
 
 Aplicación Android para iniciar sesión y gestionar incidencias a través de una API REST propia en C# con ASP.NET Core. Los datos son ficticios.
 
@@ -213,7 +215,7 @@ Las mismas pruebas están listas en `api/src/GestorIncidencias.Api/GestorInciden
 3. Inicia sesión con `demo` / `Demo123*`: aparece el **listado** con las incidencias ficticias, mientras carga se ve *Cargando incidencias…*.
 4. Toca **+**, deja el título vacío y guarda para ver la validación. Luego llénalo y guarda: la incidencia aparece en la lista como **Abierta**.
 5. Toca una incidencia para **editarla**: cambia el texto o el estado y guarda.
-6. Usa **Marcar resuelta** / **Reabrir** para cambiar el estado desde la lista.
+6. Usa **Resolver** / **Reabrir** para cambiar el estado desde la lista.
 7. Toca **Eliminar**: la app pide confirmación antes de borrar.
 8. **Error de conexión:** detén la API y desliza la lista hacia abajo. Aparece *No se pudo conectar con la API* con el botón *Reintentar*.
 9. **Sesión inválida o expirada:** reinicia la API sin `Jwt:Key` configurada (la clave cambia) o espera a que venza el token. La siguiente acción lleva al login con el mensaje *La sesión expiró* o *Token inválido*. Para probarlo rápido, cambia `Jwt:MinutosExpiracion` a `1` en `appsettings.json`.
