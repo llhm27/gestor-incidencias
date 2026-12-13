@@ -1,0 +1,35 @@
+# ---------- .NET ----------
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Base de datos local de SQLite (se crea sola al ejecutar la API)
+*.db
+*.db-shm
+*.db-wal
+
+# Configuración con secretos (nunca subir claves ni contraseñas)
+appsettings.Development.json
+appsettings.*.local.json
+.env
+
+# ---------- Android ----------
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# ---------- Sistema ----------
+.DS_Store
+Thumbs.db
