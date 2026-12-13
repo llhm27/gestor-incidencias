@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    La API de pruebas corre en HTTP dentro de la red local, por eso se permite tráfico sin cifrar.
+    En producción la API debería usar HTTPS y esta opción debería quitarse.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Capa de Aplicación: casos de uso y contratos (interfaces). Solo depende del Dominio. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GestorIncidencias.Domain\GestorIncidencias.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

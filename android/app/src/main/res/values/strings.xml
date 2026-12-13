@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestor de Incidencias</string>
+
+    <!-- Login -->
+    <string name="login_titulo">Gestor de Incidencias</string>
+    <string name="login_subtitulo">Accede a tu panel para gestionar reportes en tiempo real</string>
+    <string name="usuario">Usuario</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="iniciando_sesion">Iniciando sesión…</string>
+    <string name="servidor_actual">Servidor: %1$s</string>
+    <string name="cambiar_servidor">Cambiar servidor</string>
+    <string name="url_servidor">URL de la API</string>
+    <string name="url_ayuda">Emulador: http://10.0.2.2:5080/ · Teléfono: http://IP-de-tu-PC:5080/</string>
+    <string name="url_invalida">La URL debe empezar con http:// o https://</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="usuario_obligatorio">Escribe tu usuario</string>
+    <string name="contrasena_obligatoria">Escribe tu contraseña</string>
+
+    <!-- Listado -->
+    <string name="titulo_listado">Panel de Incidencias</string>
+    <string name="cargando">Cargando incidencias…</string>
+    <string name="lista_vacia_titulo">Todo al día</string>
+    <string name="lista_vacia">No hay incidencias registradas en este momento.\nPresiona + para crear una nueva.</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="nueva_incidencia">Nueva incidencia</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="marcar_resuelta">Resolver</string>
+    <string name="reabrir">Reabrir</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="confirmar_eliminar_titulo">¿Eliminar incidencia?</string>
+    <string name="confirmar_eliminar_mensaje">Se eliminará \"%1$s\". Esta acción no se puede deshacer.</string>
+    <string name="incidencia_eliminada">Incidencia eliminada</string>
+    <string name="estado_cambiado">Estado cambiado a %1$s</string>
+    <string name="procesando">Procesando…</string>
+
+    <!-- Resumen / Estadísticas -->
+    <string name="total_incidencias">Total: %1$d</string>
+    <string name="abiertas_incidencias">Abiertas: %1$d</string>
+    <string name="resueltas_incidencias">Resueltas: %1$d</string>
+
+    <!-- Formulario -->
+    <string name="editar_incidencia">Editar Incidencia</string>
+    <string name="titulo">Título del problema</string>
+    <string name="descripcion">Detalles de la incidencia</string>
+    <string name="estado">Estado de la incidencia</string>
+    <string name="estado_abierta">Abierta</string>
+    <string name="estado_resuelta">Resuelta</string>
+    <string name="guardar_incidencia">Guardar Incidencia</string>
+    <string name="guardando">Guardando…</string>
+    <string name="titulo_obligatorio">El título es obligatorio</string>
+    <string name="descripcion_obligatoria">La descripción es obligatoria</string>
+    <string name="titulo_largo">El título no puede tener más de 100 caracteres</string>
+    <string name="descripcion_larga">La descripción no puede tener más de 1000 caracteres</string>
+    <string name="incidencia_creada">Incidencia creada exitosamente</string>
+    <string name="incidencia_actualizada">Incidencia actualizada exitosamente</string>
+
+    <!-- Sesión -->
+    <string name="sesion_expirada">Tu sesión es inválida o expiró. Inicia sesión de nuevo.</string>
+</resources>

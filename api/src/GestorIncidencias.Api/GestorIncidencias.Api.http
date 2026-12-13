@@ -1,0 +1,79 @@
+### Pruebas rápidas de la API (Visual Studio / VS Code con REST Client / Rider)
+@api = http://localhost:5080
+
+### 1) Sin token -> debe responder 401
+GET {{api}}/api/incidencias
+
+### 2) Login con la cuenta de prueba -> 200 con token
+# @name login
+POST {{api}}/api/auth/login
+Content-Type: application/json
+
+{
+  "usuario": "demo",
+  "password": "Demo123*"
+}
+
+### Guarda el token de la respuesta anterior
+@token = {{login.response.body.token}}
+
+### 3) Login con contraseña incorrecta -> 401
+POST {{api}}/api/auth/login
+Content-Type: application/json
+
+{
+  "usuario": "demo",
+  "password": "incorrecta"
+}
+
+### 4) Listar -> 200
+GET {{api}}/api/incidencias
+Authorization: Bearer {{token}}
+
+### 5) Crear -> 201
+POST {{api}}/api/incidencias
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "titulo": "Monitor parpadea",
+  "descripcion": "El monitor de recepción parpadea al encenderlo."
+}
+
+### 6) Crear sin título -> 400
+POST {{api}}/api/incidencias
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "titulo": "",
+  "descripcion": "Sin título"
+}
+
+### 7) Editar -> 200
+PUT {{api}}/api/incidencias/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "titulo": "Impresora sin conexión (2.º piso)",
+  "descripcion": "La impresora no aparece en la red desde el lunes.",
+  "estado": "Abierta"
+}
+
+### 8) Cambiar estado -> 200
+PATCH {{api}}/api/incidencias/1/estado
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "estado": "Resuelta"
+}
+
+### 9) Obtener una que no existe -> 404
+GET {{api}}/api/incidencias/9999
+Authorization: Bearer {{token}}
+
+### 10) Eliminar -> 204
+DELETE {{api}}/api/incidencias/1
+Authorization: Bearer {{token}}

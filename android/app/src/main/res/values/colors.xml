@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta principal de la marca -->
+    <color name="azul">#4F46E5</color>
+    <color name="azul_oscuro">#3730A3</color>
+    <color name="azul_contenedor">#EEF2FF</color>
+
+    <!-- Superficie y texto -->
+    <color name="fondo">#F8FAFC</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="texto">#0F172A</color>
+    <color name="texto_secundario">#64748B</color>
+    <color name="borde_tarjeta">#E2E8F0</color>
+
+    <!-- Estados de incidencias -->
+    <color name="abierta_fondo">#FEF3C7</color>
+    <color name="abierta_texto">#B45309</color>
+    <color name="abierta_borde">#FDE68A</color>
+
+    <color name="resuelta_fondo">#D1FAE5</color>
+    <color name="resuelta_texto">#047857</color>
+    <color name="resuelta_borde">#A7F3D0</color>
+
+    <!-- Errores y alertas -->
+    <color name="error">#B91C1C</color>
+    <color name="error_fondo">#FEE2E2</color>
+    <color name="error_borde">#FECACA</color>
+</resources>
